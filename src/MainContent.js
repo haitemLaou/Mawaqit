@@ -64,7 +64,6 @@ export default function MainContent() {
   const [time, setTime] = useState("");
   const [hijriDate, setHijriDate]=useState("");
   const [miladiDate, setMiladiDate]=useState("");
-  const [timeLeft, setTimeLeft] = useState("");
   const handleToggle = () => {
     setOpen((prev) => !prev);
   };

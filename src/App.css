@@ -78,7 +78,7 @@ header{
     background-color: #0000009b;
 }
 .info{
-    background-color:  #2b542c91;;
+    background-color:  rgba(33, 16, 115, 0.7);
     border-radius: 20px;
     height: 100px;
     display: flex;

@@ -4,7 +4,7 @@ import React from 'react'
 
 export default function Prayer({salah , wait , adan , wakt}) {
   return (
-    <div /* style={{backgroundColor :wakt==salah? "rgba(95, 40, 146, 0.7)" : "rgba(240, 248, 255, 0.459)" }} */
+    <div /* style={{backgroundColor :wakt==salah? "#2b542c91" : "rgba(240, 248, 255, 0.459)" }} */
     className={wakt==salah? "waktSalah" : "Prayer" }
     >
                 <div className="salah">
